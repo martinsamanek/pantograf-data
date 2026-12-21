@@ -1,6 +1,6 @@
 {
   "contract_version": 1,
-  "manifest_sha256": "89395ca60e362f1a36b12efa9e660164050d34a122b481f582339c682b5e9113",
-  "manifest_url": "https://github.com/martinsamanek/pantograf-data/releases/download/data-brno-20261214-75154d46bab602b3/manifest.json",
-  "revision": 33
+  "manifest_sha256": "70d3b39ef547ee50f75b7cc0476fa7986e5049299ed13362f0b4e641a881ec0b",
+  "manifest_url": "https://github.com/martinsamanek/pantograf-data/releases/download/data-brno-20261221-31784661e7bc1734/manifest.json",
+  "revision": 40
 }
